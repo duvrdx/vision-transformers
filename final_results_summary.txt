@@ -1,0 +1,44 @@
+--- RESUMO FINAL DOS EXPERIMENTOS ---
+Gerado em: 2025-12-09 22:39:24
+========================================
+
+Experimento: train_itapemirim               | Backbone: resnet152         
+  -> Melhor IoU de Validação: 0.6294 (na época 150)
+  -> Perda Final (Treino/Val): 0.7538 / 0.7514
+------------------------------------------------------------
+Experimento: train_itapemirim               | Backbone: efficientnet-b5   
+  -> Melhor IoU de Validação: 0.6567 (na época 278)
+  -> Perda Final (Treino/Val): 0.7499 / 0.7482
+------------------------------------------------------------
+Experimento: train_doce                     | Backbone: resnet152         
+  -> Melhor IoU de Validação: 0.8469 (na época 207)
+  -> Perda Final (Treino/Val): 0.5836 / 0.5852
+------------------------------------------------------------
+Experimento: train_doce                     | Backbone: efficientnet-b5   
+  -> Melhor IoU de Validação: 0.6990 (na época 9)
+  -> Perda Final (Treino/Val): 0.5996 / 0.6265
+------------------------------------------------------------
+Experimento: train_doce_test_itapemirim     | Backbone: resnet152         
+  -> Melhor IoU de Validação: 0.5258 (na época 89)
+  -> Perda Final (Treino/Val): 0.5861 / 0.7579
+------------------------------------------------------------
+Experimento: train_doce_test_itapemirim     | Backbone: efficientnet-b5   
+  -> Melhor IoU de Validação: 0.5436 (na época 140)
+  -> Perda Final (Treino/Val): 0.5889 / 0.7582
+------------------------------------------------------------
+Experimento: train_itapemirim_test_doce     | Backbone: resnet152         
+  -> Melhor IoU de Validação: 0.6977 (na época 20)
+  -> Perda Final (Treino/Val): 0.7539 / 0.6260
+------------------------------------------------------------
+Experimento: train_itapemirim_test_doce     | Backbone: efficientnet-b5   
+  -> Melhor IoU de Validação: 0.7193 (na época 87)
+  -> Perda Final (Treino/Val): 0.7591 / 0.6180
+------------------------------------------------------------
+Experimento: itapemirim_doce                | Backbone: resnet152         
+  -> Melhor IoU de Validação: 0.8100 (na época 210)
+  -> Perda Final (Treino/Val): 0.6456 / 0.6531
+------------------------------------------------------------
+Experimento: itapemirim_doce                | Backbone: efficientnet-b5   
+  -> Melhor IoU de Validação: 0.7615 (na época 363)
+  -> Perda Final (Treino/Val): 0.6523 / 0.6585
+------------------------------------------------------------
